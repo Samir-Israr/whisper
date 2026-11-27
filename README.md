@@ -82,3 +82,22 @@ These features represent the development roadmap and are not necessarily availab
 Whisper aims to bring an engaging social deduction experience to mobile devices, combining strategic deception, communication and logical thinking into a customisable party game.
 
 **WHISPER — DISCUSS. DECEIVE. WIN.**
+
+---
+
+## Screenshots
+
+### Main Menu
+![Whisper Main Menu](screenshots/01-main-menu.jpeg)
+
+### Game Setup
+![Whisper Game Setup](screenshots/02-game-setup.jpeg)
+
+### Role Reveal
+![Whisper Role Reveal](screenshots/03-role-reveal.jpeg)
+
+### Voting
+![Whisper Voting](screenshots/04-voting.jpeg)
+
+### Results
+![Whisper Results](screenshots/05-results.jpeg)
