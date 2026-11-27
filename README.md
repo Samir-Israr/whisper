@@ -1,34 +1,84 @@
 # Whisper
 
-### An Independent Mobile Application
+### Discuss. Deceive. Win.
 
-Whisper is an independently developed mobile application built using Flutter and Dart.
+**Whisper** is a mobile social deduction party game built around deception, communication, strategy and logical thinking.
 
-## Overview
+Players are divided into Innocents and hidden Impostors. Through private role reveals, discussions and voting, players must identify who they can trust.
 
-Whisper is a personal software development project where I handle the development and implementation independently.
+## Gameplay
 
-## Technologies
+Whisper follows a structured, round-based gameplay experience.
 
-- Flutter
-- Dart
+1. **Game Setup** – Configure player counts, Impostor counts and match rules.
+2. **Private Role Reveal** – Players privately receive their assigned information.
+3. **Discussion** – Exchange clues, question suspicious behaviour and analyse other players.
+4. **Voting** – Vote for the player believed to be the Impostor.
+5. **Results** – Reveal the outcome and prepare for another round.
+
+## Game Modes & Customisation
+
+Whisper is designed around configurable gameplay rules.
+
+- Adjustable player counts.
+- Configurable Impostor counts.
+- Classic gameplay.
+- Chaos Mode.
+- Continue-if-Innocent rules.
+
+Some customisation options are part of the planned development roadmap.
+
+## Design & Interface
+
+Whisper features a custom dark visual identity built around black, charcoal and purple accents.
+
+The interface focuses on:
+- Consistent visual styling.
+- Custom typography and icons.
+- Clear navigation.
+- Dedicated screens for each gameplay phase.
+- An immersive, minimal interface.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Flutter | Cross-platform mobile development |
+| Dart | Application programming language |
+| SharedPreferences | Local preference storage |
+| audioplayers | Audio playback |
+| flutter_localizations | Localization infrastructure |
+| intl | Internationalization |
+| Google Fonts | Typography |
 
 ## Development
 
-**Developer:** Samir Israr
+**Developer:** Samir Israr  
+**Development Type:** Independent / Solo Project  
+**Platform:** Mobile  
+**Framework:** Flutter  
+**Language:** Dart
 
-**Role:** Independent Developer
+Development covers application architecture, interface implementation, gameplay systems, local preferences, audio integration and localization.
 
-**Platform:** Mobile
+## Planned Development
 
-## Features
+Future development goals include:
 
-Feature documentation coming soon.
+- Additional visual themes.
+- Premium gameplay options.
+- Account management.
+- Cloud synchronization.
+- In-app purchases.
+- Advertisement integration.
+- Expanded language support.
 
-## Screenshots
+Planned language support includes English, Arabic, Urdu, Hindi and French.
 
-Screenshots coming soon.
+These features represent the development roadmap and are not necessarily available in the current version.
 
-## Status
+## Vision
 
-Under Development
+Whisper aims to bring an engaging social deduction experience to mobile devices, combining strategic deception, communication and logical thinking into a customisable party game.
+
+**WHISPER — DISCUSS. DECEIVE. WIN.**
