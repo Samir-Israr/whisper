@@ -1,4 +1,4 @@
-<img width="852" height="1846" alt="image" src="https://github.com/user-attachments/assets/6282f80e-25e2-4e18-a86e-ae6d35bee439" /># Whisper
+# Whisper
 
 ### Discuss. Deceive. Win.
 
